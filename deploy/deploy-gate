@@ -6,7 +6,7 @@
 set -euo pipefail
 APP="${1:-sepehrgr}"
 case "$APP" in
-  sepehrgr|hormozsteel) ;;
+  sepehrgr|hormozsteel|cusp) ;;
   *) echo "Unknown app: $APP" >&2; exit 2 ;;
 esac
 read -r -a ARGS <<< "${SSH_ORIGINAL_COMMAND:-}"   # split into words; nothing is executed or expanded
